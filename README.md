@@ -234,6 +234,9 @@ Zenmap scan results
 
 
 👤 Author
+
 Patrick Isong
+
 Cybersecurity Professional
+
 LinkedIn: www.linkedin.com/in/patrick-isong-12645b426
